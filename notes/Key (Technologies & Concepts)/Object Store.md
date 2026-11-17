@@ -118,13 +118,13 @@ There are **_five major components_** to the Object Storage Architecture.
     - **Root Object**: Identifies the device itself (its capacity, health, etc.).
     - **Group Object**: Acts like a “directory” or container, grouping related objects.
     - **User Object**: Holds actual application data (the file’s bytes).
-	1. **User Object Breakdown**
-	    - **Application Data**
-	        - The raw file contents you `Open`/`Read`/`Write`—exactly what you’d see in a traditional file.
-	    - **Storage Attributes**
-	        - Device‐managed metadata (object ID, block pointers, length, allocated size)—analogous to inodes.
-	    - **User Attributes**
-	        - Arbitrary key/value pairs for ACLs, ownership, tags, checksums—opaque to the device but essential for catalogs and policy engines.
+    1. **User Object Breakdown**
+        - **Application Data**
+            - The raw file contents you `Open`/`Read`/`Write`—exactly what you’d see in a traditional file.
+        - **Storage Attributes**
+            - Device‐managed metadata (object ID, block pointers, length, allocated size)—analogous to inodes.
+        - **User Attributes**
+            - Arbitrary key/value pairs for ACLs, ownership, tags, checksums—opaque to the device but essential for catalogs and policy engines.
 
 By unifying payload and per‐object metadata, and exposing a simple byte‐range API, object stores give you maximum flexibility (different RAID levels, QoS, lifecycle rules) on a per‐object basis, while keeping all metadata in a scalable service.
 
@@ -245,11 +245,11 @@ By splitting authorization and layout (Metadata Server) from the heavy data path
 1. **Write Path Burden**
     - **Traditional NAS/File Server**: Every write goes through a central filer head, which must decide how to map file writes into disk blocks and optimize placement across tracks and sectors. Under heavy load—especially with many clients checkpointing simultaneously—this filer head becomes a major bottleneck.
     - **Object Storage (OSD-based)**: Clients send their data straight to the OSDs, which each have onboard CPU and memory to manage their own local placement and replication. There’s no intermediate “filer head,” so a single client can write in parallel to multiple OSDs, and many clients can do so simultaneously without overloading any single metadata server or controller.
-        
+
 2. **Peak and Sustained Throughput**
     - **Checkpoint and Burst Workloads**: In HPC or large-scale compute (e.g. MPI jobs hitting a barrier and checkpointing), object storage can absorb massive bursts across dozens or hundreds of OSDs at once—peak write rates that traditional SAN/NAS can’t match.
     - **Aggregate Sustained I/O**: For long-running analytics or streaming workloads, the distributed, peer-to-peer nature of OSDs delivers far higher overall bandwidth. No one component ever has to serialize all I/O.
-        
+
 3. **Modern Analytics & ML Integration**
     - **Externalized Data**: Systems like Snowflake or many ML platforms store their “persistent” data in object stores (e.g. S3) and pull it into local caches or compute nodes as needed.
     - **Overhead vs. Optimization**: Reading terabytes off S3 is slower than a local disk read, but private networking (e.g. AWS PrivateLink), regional co-location of compute and storage, and smart pre-fetching can dramatically reduce latency. This design trades off a bit of raw speed for virtually unlimited scale and simplified durability.
@@ -323,7 +323,7 @@ By balancing these considerations—security, scalability, cost, and performance
 
 - **Strong Consistency**
     - Read-after-write and list consistency guarantee that once a write succeeds, subsequent reads/list operations immediately see the update—no stale data.
-        
+
 - **High Performance & Scalability**
     - Virtually unlimited throughput: each prefix supports ≥ 3,500 PUT/POST/DELETE and ≥ 5,500 GET requests per second.
     - Parallel multipart uploads/downloads stripe data across many servers.
@@ -343,7 +343,7 @@ By balancing these considerations—security, scalability, cost, and performance
 
 - **Event Notifications**
     - Trigger Lambda, SNS, or SQS on object create/delete or prefix/suffix filters—build serverless pipelines and workflows.
-        
+
 - **Audit & Monitoring**
     - Server access logging and CloudTrail data events for every API call.
     - CloudWatch metrics (1-minute granularity) and alarms at bucket or prefix level.
