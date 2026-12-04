@@ -1,3 +1,5 @@
+package com.shivam151990;
+
 import com.shivam151990.lld.loyalty_points.repo.InMemLoyaltyPointsRepo;
 import com.shivam151990.lld.loyalty_points.service.LoyaltyPointService;
 import com.shivam151990.lld.loyalty_points.model.LoyaltyPoints;

@@ -1,3 +1,5 @@
+package com.shivam151990;
+
 import com.shivam151990.lld.product_catalog.service.CatalogService;
 import com.shivam151990.lld.product_catalog.exception.DuplicateCategoryException;
 import com.shivam151990.lld.product_catalog.exception.InvalidCatalogOperationException;

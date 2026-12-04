@@ -1,3 +1,5 @@
+package com.shivam151990;
+
 import com.shivam151990.lld.notification_service.NotificationChannel;
 import com.shivam151990.lld.notification_service.NotificationService;
 import org.junit.jupiter.api.AfterEach;

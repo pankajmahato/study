@@ -1,3 +1,5 @@
+package com.shivam151990;
+
 import com.shivam151990.lld.stock_observer.service.StockManager;
 import com.shivam151990.lld.stock_observer.exception.StockNotAvailabeException;
 import com.shivam151990.lld.stock_observer.service.StockObserver;

@@ -1,3 +1,5 @@
+package com.shivam151990;
+
 import com.shivam151990.lld.reviews_and_ratings.exception.ProductRatingException;
 import com.shivam151990.lld.reviews_and_ratings.exception.RatingExistsForUserException;
 import com.shivam151990.lld.reviews_and_ratings.model.ProductRating;

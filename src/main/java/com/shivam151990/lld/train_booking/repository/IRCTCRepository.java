@@ -6,14 +6,13 @@ import com.shivam151990.lld.train_booking.model.Train;
 import com.shivam151990.lld.train_booking.model.TrainRoute;
 
 import java.util.List;
-import java.util.Map;
 import java.util.Optional;
 
 public interface IRCTCRepository {
 
     List<Train> createTrain(int count);
 
-    Map<Train, List<Seat>> createSeatsPerTrain(List<Train> trains, int seatCount);
+    void createSeatsPerTrain(List<Train> trains, int seatCount);
 
     void addTrainRoute(Train t, TrainRoute tr);
 

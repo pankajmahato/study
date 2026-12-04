@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Key (Technologies & Concepts)/Authentication  & Authorization.md",
+                "file": "Key (Technologies & Concepts)/Microservices.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Authentication  & Authorization"
+              "title": "Microservices"
             }
           }
         ]
@@ -173,6 +173,11 @@
   },
   "active": "ff4c130d956892fd",
   "lastOpenFiles": [
+    "Untitled.md",
+    "Key (Technologies & Concepts)/Microservices.md",
+    "High Level Design/Live Streaming.md",
+    "Key (Technologies & Concepts)/Networking.md",
+    "Key (Technologies & Concepts)/Authentication  & Authorization.md",
     "Key (Technologies & Concepts)/Java.md",
     "Key (Technologies & Concepts)/Mongo.md",
     "Key (Technologies & Concepts)/DynamoDB.md",
@@ -181,17 +186,13 @@
     "Key (Technologies & Concepts)/PostgreSQL.md",
     "To Study.md",
     "Learn.md",
-    "Key (Technologies & Concepts)/Networking.md",
-    "Key (Technologies & Concepts)/Microservices.md",
     "Key (Technologies & Concepts)/Back Of The envelope Estimates.md",
     "Lambda.md",
     "Interviews.md",
     "Key (Technologies & Concepts)/CDC.md",
-    "Key (Technologies & Concepts)/Authentication  & Authorization.md",
     "Key (Technologies & Concepts)/Cassandra.md",
     "Key (Technologies & Concepts)/Kafka.md",
     "High Level Design/Nearby Friends.md",
-    "High Level Design/Live Streaming.md",
     "Key (Technologies & Concepts)/Elasticsearch.md",
     "Key (Technologies & Concepts)/Redis.md",
     "Key (Technologies & Concepts)/Geo.md",
@@ -199,7 +200,6 @@
     "Key (Technologies & Concepts)/Database Tech Comparison.md",
     "High Level Design/Payment System.md",
     "img/livestreaming/live_streaming.png",
-    "q53o9ttjkm5j6459-e3piruhnmhf;tl'fpv bkii0hkng'd.md",
     "img/amazon_dynamodb/dynamodb-partition-key-1.gif",
     "img/amazon_dynamodb/p1.png",
     "img/livestreaming/live_stream_workflow.png",

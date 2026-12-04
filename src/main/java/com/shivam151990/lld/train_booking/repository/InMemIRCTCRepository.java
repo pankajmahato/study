@@ -1,13 +1,8 @@
 package com.shivam151990.lld.train_booking.repository;
 
-import com.shivam151990.lld.train_booking.model.Booking;
-import com.shivam151990.lld.train_booking.model.ClassCategory;
-import com.shivam151990.lld.train_booking.model.Seat;
-import com.shivam151990.lld.train_booking.model.Train;
-import com.shivam151990.lld.train_booking.model.TrainRoute;
+import com.shivam151990.lld.train_booking.model.*;
 
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -29,17 +24,14 @@ public class InMemIRCTCRepository implements IRCTCRepository {
     }
 
     @Override
-    public Map<Train, List<Seat>> createSeatsPerTrain(List<Train> trains, int seatCount) {
-        Map<Train, List<Seat>> trainSeats = new HashMap<>();
+    public void createSeatsPerTrain(List<Train> trains, int seatCount) {
         for (Train t : trains) {
             List<Seat> seats = new ArrayList<>();
             for (int i = 1; i <= seatCount; i++) {
                 seats.add(new Seat(ClassCategory.random(), i, t.getTrainNumber()));
             }
-            trainSeats.put(t, seats);
             seatsByTrainId.put(t.getTrainNumber(), seats);
         }
-        return trainSeats;
     }
 
     @Override
